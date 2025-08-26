@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<head>
+  <title>Fresher Job Application Form</title>
+  <style>
+    table, th, td {
+      border: 1px solid black;
+      border-collapse: collapse;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2>Fresher Job Application Form</h2>
+  <form>
+    <table>
+      <tr>
+        <th>Field</th>
+        <th>Input</th>
+      </tr>
+      <tr>
+        <td>Full Name</td>
+        <td><input type="text" placeholder="Enter your name"></td>
+      </tr>
+      <tr>
+        <td>Email</td>
+        <td><input type="email" placeholder="example@email.com"></td>
+      </tr>
+      <tr>
+        <td>Password</td>
+        <td><input type="password" placeholder="Enter password"></td>
+      </tr>
+      <tr>
+        <td>Phone Number</td>
+        <td><input type="tel" placeholder="123-456-7890"></td>
+      </tr>
+      <tr>
+        <td>Portfolio Website</td>
+        <td><input type="url" placeholder="https://"></td>
+      </tr>
+      <tr>
+        <td>Date of Birth</td>
+        <td><input type="date"></td>
+      </tr>
+      <tr>
+        <td>Preferred Interview Time</td>
+        <td><input type="time"></td>
+      </tr>
+      <tr>
+        <td>Available From</td>
+        <td><input type="datetime-local"></td>
+      </tr>
+      <tr>
+        <td>Upload Resume</td>
+        <td><input type="file"></td>
+      </tr>
+      <tr>
+        <td>Are you willing to relocate?</td>
+        <td>
+          <input type="radio" name="relocate"> Yes
+          <input type="radio" name="relocate"> No
+        </td>
+      </tr>
+      <tr>
+        <td>Skills Known</td>
+        <td>
+          <input type="checkbox"> Python
+          <input type="checkbox"> Java
+          <input type="checkbox"> HTML
+          <input type="checkbox"> SQL
+        </td>
+      </tr>
+      <tr>
+        <td>Expected Salary (in LPA)</td>
+        <td><input type="number" placeholder="3.5"></td>
+      </tr>
+      <tr>
+        <td>Preferred Work Hours</td>
+        <td>
+          <input type="range" min="4" max="12" value="8" id="workHours" oninput="hoursOutput.value = workHours.value">
+          <output id="hoursOutput">8</output> Hours
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <input type="submit" value="Submit Application">
+          <input type="reset" value="Reset Form">
+          <input type="button" value="Preview">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
